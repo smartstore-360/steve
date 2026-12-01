@@ -27,9 +27,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#111827">
 <title>SmartStore 360</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googles.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googles.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 <style>
 /* =========================================================
@@ -489,7 +489,7 @@ button.xs{cursor:pointer}button.xs:hover{background:rgba(31,41,55,.8)}
     <form id="loginForm" class="login-form" novalidate>
       <label class="lf-field">
         <span class="lf-icon" aria-hidden="true"><i class="fas fa-user"></i></span>
-        <input id="username" placeholder="Username" aria-label="Username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="64" enterkeyhint="next" required>
+        <input id="username" placeholder="Username" aria-label="Username" autocomplete="username" autoctalize="none" autocorrect="off" spellcheck="false" maxlength="64" enterkeyhint="next" required>
       </label>
       <label class="lf-field">
         <span class="lf-icon" aria-hidden="true"><i class="fas fa-lock"></i></span>
@@ -599,7 +599,7 @@ button.xs{cursor:pointer}button.xs:hover{background:rgba(31,41,55,.8)}
           <div id="creditFields" class="credit-box span-2 hidden" aria-live="polite">
             <div class="small bold credit-title">Buying on credit — who owes this?</div>
             <div class="form-grid">
-              <label class="field"><span>Customer name *</span><input id="custName" maxlength="80" autocomplete="off" autocapitalize="words" enterkeyhint="next" placeholder="e.g. Ama Mensah"></label>
+              <label class="field"><span>Customer name *</span><input id="custName" maxlength="80" autocomplete="off" autoctalize="words" enterkeyhint="next" placeholder="e.g. Ama Mensah"></label>
               <label class="field"><span>Phone number *</span><input id="custPhone" type="tel" inputmode="tel" maxlength="24" autocomplete="off" enterkeyhint="done" placeholder="e.g. 0244123456"></label>
               <label class="field"><span>Amount paid now (if any)</span><input id="depAmount" type="number" inputmode="decimal" step="0.01" min="0" placeholder="0.00" enterkeyhint="done"></label>
               <div class="field"><span>Paid now with</span><div class="seg" id="depSeg" role="radiogroup"><button type="button" data-dep="Cash" class="active" role="radio" aria-checked="true">Cash</button><button type="button" data-dep="Momo" role="radio" aria-checked="false">Momo</button></div></div>
@@ -1015,7 +1015,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) Idle
    • Hosted elsewhere (e.g. GitHub Pages) → calls the same backend over
      HTTPS. Paste your Apps Script web-app URL (ends in /exec) below.
    --------------------------------------------------------- */
-const API_URL = 'https://script.google.com/macros/s/AKfycbxlIgQXnShdtDpNXeN3kf4Kw-YMsexu-rdz4gayhTtC6CNzuHhILvSQLvp62LZhoQgbCQ/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzw5z41ENH_09VDu5df3tUJwy-cwJ8ObyVz8O8wMzpQUXBxmhAEkPr0u4qppZUXRwl0/exec';
 const hasGAS = !!(window.google && google.script && google.script.run);
 /* ---- App brand (the two brand builds of this app differ only here, in the brand strings and in the icons) ---- */
 const BRAND = { name: 'SmartStore 360', file: 'smartstore',
